@@ -1,0 +1,208 @@
+*{
+    padding: 0;
+    margin: 0;
+    background: #070b18; /* или #040442, или #18181a — все были в твоём градиенте */
+    color: #f1f1f1;
+
+    font-family: 'Segoe UI', sans-serif;
+    
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.nav-writter {
+    display: flex;
+    justify-content: space-between; /* распределяем: логотип | центр | пусто */
+    align-items: center;
+    padding: 20px 40px;
+    position: relative;
+}
+
+/* Центруем ul через абсолютное позиционирование */
+.nav-writter--midd {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.logo{
+    padding-left: 160px ;
+    color: rgb(46, 137, 229);
+}
+.nav-writter--midd ul {
+    display: flex;
+    gap: 90px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.nav-writter--midd li{
+    cursor: pointer;
+    transition: color 0.3s;
+    font-size: 20px;
+}
+
+.nav-writter--midd li:hover {
+    color: rgb(46, 137, 229);
+}
+
+.box-sel{
+    border: 2px dashed white;
+    padding: 10px 30px 10px 30px;
+    border-radius: 20px;
+    font-size: 18px;
+}
+
+.box-sel:active{
+    border: 2px dashed rgb(46, 137, 229);
+    color: rgb(46, 137, 229);
+}
+.nav-writter--ritg {
+    margin-right: 160px; /* двигай влево, уменьшая это значение */
+}
+
+
+.main-writter {
+    display: flex;
+    flex-direction: column;       /* элементы сверху вниз */
+    justify-content: center;      /* центрируем по вертикали */
+    align-items: center;          /* центрируем по горизонтали */
+    height: calc(80vh - 80px);  /* на всю высоту окна, минус шапка */
+    text-align: center;
+}
+.main-writter--h1{
+    color: rgb(46, 137, 229);
+    font-size: 65px;
+    margin-bottom: 20px;
+}
+
+.main-writter--p{
+    font-size: 20px;
+}
+
+.box-main{
+    margin-top: 30px;
+    background-color: rgb(46, 137, 229);
+    border: none;
+    padding: 14px 40px 14px 40px ;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 18px;
+}
+
+
+.box-main:hover{
+    cursor: pointer;
+}
+
+.footer {
+    padding: 40px 20px;
+    text-align: center;
+    margin-top: 50px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: rgb(46, 137, 229);
+    margin-bottom: 20px;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 20px 0;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.footer-links a {
+    color: #f1f1f1;
+    text-decoration: none;
+    font-size: 18px;
+    transition: color 0.3s;
+}
+
+.footer-links a:hover {
+    color: rgb(46, 137, 229);
+}
+
+.footer-copy {
+    font-size: 14px;
+    color: #aaa;
+}
+
+/* Модалка */
+.modal {
+  display: none; 
+  position: fixed;
+  z-index: 1000;
+  left: 0; top: 0;
+  width: 100%; height: 100%;
+
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  padding: 30px;
+  border-radius: 12px;
+  max-width: 400px;
+  width: 100%;
+  color: #fff;
+  text-align: center;
+  position: relative;
+}
+
+.modal-content h2 {
+  margin-bottom: 20px;
+  color: rgb(46, 137, 229);
+}
+
+.modal-content input,
+.modal-content select,
+.modal-content textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  margin-bottom: 12px;
+  font-size: 16px;
+}
+
+.modal-content textarea {
+  resize: none;
+}
+
+.modal-content button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  background: rgb(46, 137, 229);
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.modal-content button:hover {
+  background: rgb(30, 100, 200);
+}
+
+.close {
+  position: absolute;
+  top: 10px; right: 15px;
+  font-size: 28px;
+  cursor: pointer;
+  color: #fff;
+}

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/src/style.css">
+    <title>Document</title>
+</head>
+
+<body>
+        <!-- nav-->
+    <div class="nav-writter">
+        <span class="nav-writter--left">
+            <a href="/src/index.html">
+                <h1 class="logo">Elite5</h1>
+            </a>
+        </span>
+        <span class="nav-writter--midd">
+            <ul>
+                <a href="/src/about.html">
+                    <li>О нас</li>
+                </a>
+                <a href="/src/project.html">
+                    <li>Проекты</li>
+                </a>
+                <a href="/src/team.html">
+                    <li>Команда</li>
+                </a>
+                <a href="/src/conta.html">
+                    <li>Контакты</li>
+                </a>
+            </ul>
+        </span>
+        <span class="nav-writter--ritg">
+            <button class="box-sel">Заказать</button>
+            <!-- Модальное окно -->
+            <div id="modal" class="modal">
+                <div class="modal-content">
+                    <span class="close">&times;</span>
+                    <h2>Оформить заказ</h2>
+                    <form id="orderForm">
+                        <input type="text" name="name" placeholder="Ваше имя" required>
+                        <input type="email" name="email" placeholder="Ваш Email" required>
+                        <input type="tel" name="phone" placeholder="Ваш номер телефона" required>
+
+                        <select name="orderType" required>
+                            <option value="" disabled selected>Выберите тип заказа</option>
+                            <option value="game">Создание игры</option>
+                            <option value="website">Создание сайта</option>
+                            <option value="design">Дизайн проекта</option>
+                        </select>
+
+                        <textarea name="message" placeholder="Ваши пожелания" rows="4" required></textarea>
+
+                        <button type="submit">Отправить</button>
+                    </form>
+                </div>
+            </div>
+        </span>
+    </div>
+    <!-- основное -->
+    ПРОЕКТЫ
+        <!-- footer-->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">Elite5</div>
+            <ul class="footer-links">
+                <a href="/src/about.html">
+                    <li>О нас</li>
+                </a>
+                <a href="/src/project.html">
+                    <li>Проекты</li>
+                </a>
+                <a href="/src/team.html">
+                    <li>Команда</li>
+                </a>
+                <a href="/src/conta.html">
+                    <li>Контакты</li>
+                </a>
+            </ul>
+            <p class="footer-copy">© 2025 Elite5. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
